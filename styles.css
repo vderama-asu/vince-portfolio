@@ -1,14 +1,494 @@
 /* CSS by Vince Derama */
 
 /* Color Palette
-    COLOR 1
-    COLOR 2
-    COLOR 3
-    COLOR 4
-    COLOR 5*/
+    Background:     #f8f8f6
+    Cards:          #ffffff
+    Primary Text:   #222222
+    Secondary Text: #666666
+    Borders:        #dddddd
 
 /* GLOBAL (base) MOBILE FIRST */
-body{
-    background-color: lightgrey;
+
+* {
+    box-sizing: border-box;
 }
 
+body {
+    background-color: #f8f8f6;
+    color: #222222;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    margin: 0;
+    padding: 24px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+}
+
+h1, h2, h3, h4, p, figure {
+    margin: 0;
+}
+
+a {
+    color: #222222;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #666666;
+}
+
+a:focus-visible {
+    outline: 2px solid #222222;
+    outline-offset: 4px;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/*  HEADER */
+
+header {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+header p {
+    font-size: 14px;
+    color: #666666;
+}
+
+
+/*  NAVIGATION  */
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/*  MAIN CONTENT  */
+
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    min-width: 0;
+    gap: 48px;
+}
+
+
+/*  INTRODUCTION  */
+
+.intro {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.intro h2 {
+    font-size: 36px;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    max-width: 700px;
+}
+
+.intro p {
+    color: #666666;
+    max-width: 600px;
+}
+
+
+/* ===== HOME PAGE ===== */
+
+#work {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+#work h2 {
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.project a {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.project img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.project h3 {
+    font-size: 18px;
+}
+
+.project p {
+    font-size: 14px;
+    color: #666666;
+}
+
+
+/* ===== WORK PAGE ===== */
+
+#work-details {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+}
+
+#work-details h2 {
+    font-size: 20px;
+    font-weight: normal;
+}
+
+
+/* Project Detail Cards */
+
+.project-detail {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+}
+
+.project-detail h3 {
+    font-size: 28px;
+}
+
+.project-detail h4 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.project-detail p {
+    line-height: 1.6;
+}
+
+
+/* Feature Image */
+
+.feature-image img {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+
+/* Process and Result Images */
+
+.project-images {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.project-images img {
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+}
+
+.project-images figcaption {
+    font-size: 14px;
+    color: #666666;
+    margin-top: 8px;
+}
+
+
+/* Challenge and Outcome */
+
+.challenge,
+.outcome {
+    max-width: 700px;
+}
+
+
+/* ===== ABOUT PAGE ===== */
+
+
+/* Biography */
+
+.bio {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.bio img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+.bio-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.bio-content h2 {
+    font-size: 32px;
+    line-height: 1.2;
+}
+
+.bio-content p {
+    color: #666666;
+}
+
+
+/* Professional Experience */
+
+#experience {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+#experience h2 {
+    font-size: 24px;
+}
+
+.experience-item {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 24px 0;
+    border-top: 1px solid #dddddd;
+}
+
+.date {
+    font-size: 14px;
+    color: #666666;
+}
+
+.role {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.role h3 {
+    font-size: 20px;
+}
+
+.role p {
+    line-height: 1.6;
+}
+
+
+/* ===== CONTACT PAGE ===== */
+
+#contact-details {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+}
+
+#contact-details h2 {
+    font-size: 24px;
+}
+
+.contact-method {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px 0;
+    border-top: 1px solid #dddddd;
+}
+
+.contact-method h3 {
+    font-size: 18px;
+}
+
+.contact-method ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.contact-method a {
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+}
+
+
+/* ===== FOOTER ===== */
+
+footer {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 24px;
+    border-top: 1px solid #dddddd;
+    font-size: 14px;
+    color: #666666;
+}
+
+
+/* ===== DESKTOP MEDIA QUERY ===== */
+
+@media (min-width: 800px) {
+
+
+    /* Global Page Layout */
+
+    body {
+        grid-template-columns: 180px 1fr;
+        gap: 48px;
+        padding: 40px;
+        max-width: 1440px;
+        margin: 0 auto;
+    }
+
+
+    /* Header */
+
+    header {
+        grid-column: 1 / -1;
+    }
+
+
+    /* Navigation */
+
+    nav {
+        grid-column: 1;
+        align-self: start;
+        position: sticky;
+        top: 40px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+
+    /* Main Content */
+
+    main {
+        grid-column: 2;
+        gap: 80px;
+    }
+
+
+    /* Introduction */
+
+    .intro {
+        padding: 32px 0;
+    }
+
+    .intro h2 {
+        font-size: 64px;
+        letter-spacing: -2px;
+    }
+
+
+    /* Home Page */
+
+    #work {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+    }
+
+    #work h2 {
+        grid-column: 1 / -1;
+    }
+
+
+    /* Work Page */
+
+    #work-details {
+        gap: 48px;
+    }
+
+    .project-detail {
+        padding: 40px;
+        gap: 32px;
+    }
+
+    .project-detail h3 {
+        font-size: 36px;
+    }
+
+    .project-images {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+    }
+
+    .project-images h4 {
+        grid-column: 1 / -1;
+    }
+
+
+    /* About Page */
+
+    .bio {
+        grid-template-columns: 1fr 2fr;
+        align-items: start;
+        gap: 48px;
+    }
+
+    .bio-content h2 {
+        font-size: 40px;
+    }
+
+    #experience {
+        gap: 32px;
+    }
+
+    .experience-item {
+        grid-template-columns: 150px 1fr;
+        gap: 32px;
+    }
+
+
+    /* Contact Page */
+
+    #contact-details {
+        grid-template-columns: 1fr 1fr;
+        gap: 48px;
+    }
+
+    #contact-details h2 {
+        grid-column: 1 / -1;
+    }
+
+
+    /* Footer */
+
+    footer {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+}
